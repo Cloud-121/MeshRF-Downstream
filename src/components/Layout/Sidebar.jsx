@@ -343,7 +343,7 @@ const Sidebar = () => {
                      </div>
                  </div>
                  <div style={{fontSize: '0.7em', color: '#666', marginTop: '4px', fontStyle: 'italic'}}>
-                     K=1.33 Standard, K=1.0 Bare Earth
+                     K=1.33 Standard, K=1.0 Bare Earth, M=10 For Trees
                  </div>
              </div>
 
