@@ -1,17 +1,15 @@
 services:
   app:
-    image: ghcr.io/d3mocide/meshrf:latest
-    container_name: meshrf
+    image: docker pull ghcr.io/louisianameshcommunity/meshrf-downstream:latest
+    container_name: meshrf-downstream
     ports:
       - "5173:5173"
     environment:
     # Hostname for reverse proxy
-      - ALLOWED_HOSTS=localhost
-    # Custom Elevation API Endpoint (Optional)
-    # - VITE_ELEVATION_API_URL=http://localhost:8080/v1/elevation
-    # Default Map Center (Portland, OR)
-      - VITE_MAP_LAT=45.5152
-      - VITE_MAP_LNG=-122.6784
+      - ALLOWED_HOSTS=meshrf.LouisianaMesh.org
+      - VITE_ELEVATION_API_URL=https://api.open-meteo.com/v1/elevation
+      - VITE_MAP_LAT=30.451469753019115
+      - VITE_MAP_LNG=-91.19665803630602
     volumes:
       - .:/app
       - /app/node_modules
