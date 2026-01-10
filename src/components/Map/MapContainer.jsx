@@ -23,8 +23,8 @@ L.Marker.prototype.options.icon = DefaultIcon;
 
 const MapComponent = () => {
   // Default Map Center (Portland, OR)
-  const defaultLat = parseFloat(import.meta.env.VITE_MAP_LAT) || 45.5152;
-  const defaultLng = parseFloat(import.meta.env.VITE_MAP_LNG) || -122.6784;
+  const defaultLat = parseFloat(import.meta.env.VITE_MAP_LAT) || 30.451227317010215;
+  const defaultLng = parseFloat(import.meta.env.VITE_MAP_LNG) || -91.19666998909746;
   const position = [defaultLat, defaultLng];
 
   // Lifted State
