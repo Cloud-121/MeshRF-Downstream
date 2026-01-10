@@ -9,7 +9,7 @@ export const useRF = () => {
 
 export const RFProvider = ({ children }) => {
     // Selections
-    const [selectedRadioPreset, setSelectedRadioPreset] = useState('MESHCORE_PNW');
+    const [selectedRadioPreset, setSelectedRadioPreset] = useState('LOUISIANA_MSHCORE_SETTINGS');
     const [selectedDevice, setSelectedDevice] = useState('HELTEC_V3');
     const [selectedAntenna, setSelectedAntenna] = useState('STUBBY');
     
@@ -22,18 +22,18 @@ export const RFProvider = ({ children }) => {
     const [antennaGain, setAntennaGain] = useState(ANTENNA_PRESETS.STUBBY.gain);
     
     // Preferences
-    const [units, setUnits] = useState('metric'); // 'metric' or 'imperial'
-    const [mapStyle, setMapStyle] = useState('dark'); // 'dark', 'light', 'topo', 'satellite'
+    const [units, setUnits] = useState('imperial'); // 'metric' or 'imperial'
+    const [mapStyle, setMapStyle] = useState('light'); // 'dark', 'light', 'topo', 'satellite'
     
     // Environmental
     const [kFactor, setKFactor] = useState(1.33); // Standard Refraction
     const [clutterHeight, setClutterHeight] = useState(0); // Forest/Urban Obstruction (m)
     
     // Radio Params
-    const [freq, setFreq] = useState(RADIO_PRESETS.MESHCORE_PNW.freq);
-    const [bw, setBw] = useState(RADIO_PRESETS.MESHCORE_PNW.bw);
-    const [sf, setSf] = useState(RADIO_PRESETS.MESHCORE_PNW.sf);
-    const [cr, setCr] = useState(RADIO_PRESETS.MESHCORE_PNW.cr);
+    const [freq, setFreq] = useState(RADIO_PRESETS.LOUISIANA_MSHCORE_SETTINGS.freq);
+    const [bw, setBw] = useState(RADIO_PRESETS.LOUISIANA_MSHCORE_SETTINGS.bw);
+    const [sf, setSf] = useState(RADIO_PRESETS.LOUISIANA_MSHCORE_SETTINGS.sf);
+    const [cr, setCr] = useState(RADIO_PRESETS.LOUISIANA_MSHCORE_SETTINGS.cr);
 
     // Sync Logic (Migrated from Sidebar)
     

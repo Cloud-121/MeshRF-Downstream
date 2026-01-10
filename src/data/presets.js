@@ -1,4 +1,13 @@
 export const RADIO_PRESETS = {
+  LOUISIANA_MSHCORE_SETTINGS: {
+    id: 'LOUISIANA_MSHCORE_SETTINGS',
+    name: 'Louisiana MeshCore Settings',
+    freq: 915.0,
+    bw: 62.5,
+    sf: 11,
+    cr: 7,
+    power: 22
+  },
   MESHCORE_PNW: {
     id: 'MESHCORE_PNW',
     name: 'MeshCore PNW (Fast)',
